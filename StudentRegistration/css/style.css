@@ -1,0 +1,19 @@
+:root{--main:#1d4e89;--soft:#e8eff8;--bg:#f7f9fc;--ink:#1c2430;--mute:#667085;--line:#dde3ec;--err:#c0392b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:15px}
+.btn{display:inline-block;background:var(--main);color:#fff;border:1px solid var(--main);border-radius:6px;padding:9px 18px;font:600 14px inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.15)}.btn.alt{background:#fff;color:var(--main)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:14px}
+input,textarea,select{display:block;width:100%;margin-top:4px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--main)}
+.bad{border-color:var(--err);background:#fdf0ee}.err{display:block;color:var(--err);font-size:12px;font-weight:400}
+body{background:linear-gradient(160deg,var(--soft),var(--bg));min-height:100vh;padding:30px 14px}
+.box{max-width:520px;margin:auto;background:#fff;border-radius:14px;box-shadow:0 10px 30px #0002;padding:28px}
+h1{color:var(--main);font-size:23px}em{color:var(--err);font-style:normal}.note,small{color:var(--mute);margin-bottom:10px;display:block}
+.field{margin-bottom:12px}.lab{font-weight:600}.radios{display:flex;gap:18px;margin-top:4px}.radios input{display:inline;width:auto}
+small{text-align:right;font-size:12px;margin:0}
+.success{background:#e6f4ea;border:1px solid #a8d5b5;color:#1e6b36;border-radius:8px;padding:12px;margin:12px 0;font-weight:600}
+table{width:100%;border-collapse:collapse;margin-bottom:18px}th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--soft);color:var(--main);width:34%}
+.errors{color:var(--err);margin:14px 20px}
+@media(max-width:560px){.box{padding:18px}}
+@media print{.actions{display:none}body{background:#fff}.box{box-shadow:none}}

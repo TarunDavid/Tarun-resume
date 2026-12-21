@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <form class="box" id="reg" action="process.php" method="post" novalidate>
+    <h1>Student Registration</h1>
+    <p class="note">Fields marked <em>*</em> are required.</p>
+<div class="field"><p class="lab">Student Name <em>*</em></p><input name="name" id="name"><span class="err" id="e-name"></span></div>
+<div class="field"><p class="lab">Email ID <em>*</em></p><input type="email" name="email" id="email"><span class="err" id="e-email"></span></div>
+<div class="field"><p class="lab">Mobile Number <em>*</em></p><input name="mobile" id="mobile" maxlength="10" inputmode="numeric"><span class="err" id="e-mobile"></span></div>
+<div class="field"><p class="lab">Gender <em>*</em></p><div class="radios"><label><input type="radio" name="gender" value="Male"> Male</label><label><input type="radio" name="gender" value="Female"> Female</label><label><input type="radio" name="gender" value="Other"> Other</label></div><span class="err" id="e-gender"></span></div>
+<div class="field"><p class="lab">Date of Birth <em>*</em></p><input type="date" name="dob" id="dob"><span class="err" id="e-dob"></span></div>
+<div class="field"><p class="lab">Course <em>*</em></p><select name="course" id="course"><option value="">-- Select course --</option><option>B.E. Computer Science and Engineering</option><option>B.E. Information Science and Engineering</option><option>B.E. Electronics and Communication</option><option>B.E. Mechanical Engineering</option><option>B.E. Civil Engineering</option></select><span class="err" id="e-course"></span></div>
+<div class="field"><p class="lab">Address <em>*</em></p><textarea name="address" id="address" rows="3" maxlength="250"></textarea><small><span id="count">0</span>/250</small><span class="err" id="e-address"></span></div>
+    <button class="btn">Submit</button> <button type="reset" class="btn alt">Reset</button>
+  </form>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
