@@ -1,0 +1,14 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "ResumeWebsite"
+
+[[redirects]]
+  from = "/ResumeWebsite/*"
+  to = "/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/ResumeWebsite"
+  to = "/"
+  status = 301
